@@ -5,7 +5,7 @@
 - Họ và tên: Phạm Hoàng Huy
 - MSSV: 2A202603836
 - Link repo: https://github.com/justcoffeee/K5-L3B-Track3-Day18-PhamHoangHuy-2A202603836-MemorySystems4Agent
-- Commit code đã chạy: commit nộp bài trên nhánh `main`, ngay sau commit đề `fab9df1` (các log trong `lab/results/` sinh ra từ đúng mã nguồn của commit này).
+- Commit code đã chạy: `d48349c` trên nhánh `main` (các log trong `lab/results/` sinh ra từ đúng mã nguồn của commit này).
 - Môi trường: Windows 11, Python 3.14.8, venv chỉ cài bộ offline (`pytest 8.4.2`, `python-dotenv 1.0.1`, `tabulate 0.9.0`), không API key, không mạng khi chạy.
 
 ```powershell
